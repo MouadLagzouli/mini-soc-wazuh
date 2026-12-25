@@ -8,7 +8,7 @@
 
 ## Contexte
 
-TechNova est une **PME fictive** d'une cinquantaine d'employés. Elle utilise des serveurs Linux et des postes Windows, mais n'a ni équipe de sécurité ni supervision centralisée. Ses logs restent dispersés, et une attaque peut passer inaperçue.
+Mtech est une **PME fictive** d'une cinquantaine d'employés. Elle utilise des serveurs Linux et des postes Windows, mais n'a ni équipe de sécurité ni supervision centralisée. Ses logs restent dispersés, et une attaque peut passer inaperçue.
 
 **Problématique :** comment une PME aux moyens limités peut-elle détecter rapidement les cyberattaques, les analyser et y répondre à l'aide d'outils open source ?
 
