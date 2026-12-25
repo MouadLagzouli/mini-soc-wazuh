@@ -29,13 +29,17 @@ flowchart LR
         W["Windows<br/>agent Wazuh + Sysmon"]
     end
     S["Serveur Wazuh<br/>collecte et corrélation"]
+    C["Règles custom<br/>mapping MITRE ATT&CK"]
+    D["Dashboard Wazuh<br/>alertes et KPI"]
     A["Analyste L1<br/>triage et playbooks"]
     R["Rapport d'incident"]
     K -->|scan, brute force| L
     K -->|échecs de connexion| W
     L -->|logs et alertes IDS| S
     W -->|événements| S
-    S -->|alertes| A
+    C -->|détection adaptée à Mtech| S
+    S -->|alertes| D
+    D --> A
     A --> R
     S -.->|blocage d'IP| L
 ```
@@ -70,7 +74,9 @@ Toutes les machines seront placées sur un réseau isolé.
 - [ ] Installer Wazuh et connecter l'agent Linux
 - [ ] Intégrer Suricata
 - [ ] Ajouter Windows et Sysmon
-- [ ] Simuler les attaques et créer les règles personnalisées
+- [ ] Simuler les attaques et vérifier les alertes
+- [ ] Créer et tester les règles custom liées à MITRE ATT&CK
+- [ ] Construire le dashboard (alertes, KPI, techniques MITRE)
 - [ ] Configurer le blocage automatique et rédiger les playbooks
 - [ ] Mesurer les résultats et publier le rapport final
 
