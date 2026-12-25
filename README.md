@@ -44,7 +44,7 @@ flowchart LR
     S -.->|blocage d'IP| L
 ```
 
-Toutes les machines seront placées sur un réseau isolé.
+Projet personnel. Les attaques sont simulées uniquement entre mes propres machines virtuelles, sur un réseau isolé.
 
 ## Stack
 
@@ -91,10 +91,6 @@ Aucune mesure n'est disponible pour le moment. Cette section présentera :
 - le taux de détection des scénarios testés ;
 - le délai entre l'attaque et l'alerte ;
 - le nombre de fausses alertes avant et après réglage.
-
-## Cadre d'utilisation
-
-Projet pédagogique. Les attaques seront simulées uniquement entre les machines du lab, sur un réseau isolé et avec l'autorisation du responsable de l'infrastructure. Aucun mot de passe, aucune clé ni donnée réelle ne sera publié.
 
 ## Auteur
 
